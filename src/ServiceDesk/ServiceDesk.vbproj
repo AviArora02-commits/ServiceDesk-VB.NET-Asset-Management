@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><RootNamespace>ServiceDesk</RootNamespace><StartupObject>ServiceDesk.Program</StartupObject><OptionStrict>On</OptionStrict></PropertyGroup>
+<ItemGroup><ProjectReference Include="../ServiceDesk.Core/ServiceDesk.Core.vbproj" /></ItemGroup>
+</Project>
